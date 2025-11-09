@@ -1,0 +1,233 @@
+
+.login-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #b42ff7, #f107a3);
+  font-family: "Poppins", sans-serif;
+}
+
+.login-container {
+  width: 100%;a/* === Body === */
+  .login-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #fbb1fc, #8e44ad);
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+    position: relative;
+  }
+  
+  /* Optionnel : effet subtil d’animation de background */
+  @keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  .login-page {
+    background-size: 200% 200%;
+    animation: gradientBG 15s ease infinite;
+  }
+  
+  /* === Card === */
+  .login-card {
+    background: #fff;
+    padding: 50px 35px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+    width: 360px;
+    text-align: center;
+    animation: fadeIn 0.8s ease-in-out;
+  }
+  
+  .login-card h2 {
+    margin-bottom: 25px;
+    color: #8e44ad;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+  }
+  
+  /* === Formulaire === */
+  .login-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .login-card input {
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid #e0c3fc;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    background-color: #f7f0ff;
+  }
+  
+  .login-card input:focus {
+    border-color: #8e44ad;
+    box-shadow: 0 0 8px rgba(142, 68, 173, 0.3);
+    outline: none;
+  }
+  
+  /* === Bouton === */
+  .login-card button {
+    padding: 14px;
+    background: linear-gradient(135deg, #ff6fcf, #8e44ad);
+    color: #fff;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease;
+  }
+  
+  .login-card button:hover {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 8px 20px rgba(142, 68, 173, 0.3);
+  }
+  
+  /* === Footer === */
+  .login-footer {
+    margin-top: 20px;
+    font-size: 12px;
+    color: #8e44ad;
+  }
+  
+  /* === Animations === */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-15px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  height: 100vh;
+  background: #eed5f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.login-title {
+  margin-bottom: 20px;
+  color: #510d57;
+  font-size: 24px;
+}
+
+/* Formulaire */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  gap: 10px;
+}
+
+/* Champs de saisie */
+.login-input {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: border-color 0.2s ease;
+}
+
+.login-input:focus {
+  border-color: #b33abc;
+  outline: none;
+}
+
+/* Bouton */
+.login-button {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  background: #d201a1;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.login-button:hover {
+  background: #5f045c;
+}
+
+.login-card {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  width: 350px;
+  text-align: center;
+}
+
+/* === Titre === */
+.login-card h2 {
+  margin-bottom: 25px;
+  color: #9821b6;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+/* === Champs d’entrée === */
+.login-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #f2b5fd;
+  border-radius: 8px;
+  font-size: 14px;
+  background-color: #f3f0ff;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.login-card input:focus {
+  outline: none;
+  border-color: #ed3ae1;
+  box-shadow: 0 0 5px #fa8beb;
+}
+
+/* === Bouton === */
+.login-card button {
+  width: 100%;
+  padding: 12px;
+  background-color: #c33aed;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.login-card button:hover {
+  background-color: #d928b3;
+  transform: scale(1.03);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.login-card {
+  animation: fadeIn 0.6s ease-in-out;
+}
